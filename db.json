@@ -1,0 +1,39 @@
+{
+  "products": [
+    { "id": 1, "title": "iPhone 15 Pro 256GB", "price": 15990000, "oldPrice": 17500000, "image": "https://images.unsplash.com/photo-1592286927505-1def25115558?w=400", "category": "phones", "brand": "Apple", "rating": 4.9, "stock": 12, "sold": 340, "description": "Titan korpus, A17 Pro chipi, 48MP kamera. Har qanday vazifa uchun kuchli va tez.", "seller": { "name": "Apple Gadget Uzbekistan", "rating": 4.8, "reviewsCount": 2140 } },
+    { "id": 2, "title": "Samsung Galaxy S24 Ultra", "price": 14500000, "oldPrice": 16000000, "image": "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=400", "category": "phones", "brand": "Samsung", "rating": 4.8, "stock": 8, "sold": 215, "description": "S Pen, 200MP kamera, Snapdragon 8 Gen 3. AI imkoniyatlari bilan.", "seller": { "name": "Samsung Rasmiy Do'koni", "rating": 4.7, "reviewsCount": 1580 } },
+    { "id": 3, "title": "Xiaomi Redmi Note 13 Pro", "price": 3990000, "oldPrice": 4500000, "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=400", "category": "phones", "brand": "Xiaomi", "rating": 4.6, "stock": 25, "sold": 890, "description": "200MP kamera, 120Hz AMOLED ekran, 5000mAh batareya. Arzon narxda kuchli.", "seller": { "name": "Mi Store Tashkent", "rating": 4.6, "reviewsCount": 3210 } },
+    { "id": 4, "title": "MacBook Air M3 13\"", "price": 16900000, "oldPrice": null, "image": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=400", "category": "laptops", "brand": "Apple", "rating": 4.9, "stock": 6, "sold": 120, "description": "M3 chipi, 18 soatgacha batareya, yengil va nozik. Ish va o'qish uchun ideal.", "seller": { "name": "Apple Gadget Uzbekistan", "rating": 4.8, "reviewsCount": 2140 } },
+    { "id": 5, "title": "Lenovo IdeaPad Gaming 3", "price": 9500000, "oldPrice": 11000000, "image": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=400", "category": "laptops", "brand": "Lenovo", "rating": 4.5, "stock": 10, "sold": 78, "description": "RTX 4050, Ryzen 7, 16GB RAM. O'yin va dizayn uchun kuchli mashina.", "seller": { "name": "Lenovo Tech Hub", "rating": 4.5, "reviewsCount": 640 } },
+    { "id": 6, "title": "AirPods Pro 2", "price": 2790000, "oldPrice": 3200000, "image": "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=400", "category": "audio", "brand": "Apple", "rating": 4.8, "stock": 30, "sold": 456, "description": "Faol shovqinni bostirish, adaptiv audio, USB-C zaryadlash keysi.", "seller": { "name": "Apple Gadget Uzbekistan", "rating": 4.8, "reviewsCount": 2140 } },
+    { "id": 7, "title": "Sony WH-1000XM5", "price": 4500000, "oldPrice": null, "image": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=400", "category": "audio", "brand": "Sony", "rating": 4.9, "stock": 15, "sold": 203, "description": "Sinfdagi eng yaxshi shovqinni bostirish, 30 soat batareya, premium tovush.", "seller": { "name": "Sony Audio Center", "rating": 4.9, "reviewsCount": 980 } },
+    { "id": 8, "title": "Apple Watch Series 9", "price": 5200000, "oldPrice": 5800000, "image": "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=400", "category": "watches", "brand": "Apple", "rating": 4.7, "stock": 18, "sold": 167, "description": "Yorqinroq ekran, qon kislorodi, EKG. Sog'liq va faollikni kuzatish.", "seller": { "name": "Apple Gadget Uzbekistan", "rating": 4.8, "reviewsCount": 2140 } },
+    { "id": 9, "title": "Samsung Galaxy Watch 6", "price": 3400000, "oldPrice": 3900000, "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400", "category": "watches", "brand": "Samsung", "rating": 4.5, "stock": 22, "sold": 98, "description": "Aylanuvchi ramka, uyqu tahlili, Wear OS. Android telefonlar uchun ideal.", "seller": { "name": "Samsung Rasmiy Do'koni", "rating": 4.7, "reviewsCount": 1580 } },
+    { "id": 10, "title": "iPad Air 11\" M2", "price": 8900000, "oldPrice": null, "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=400", "category": "tablets", "brand": "Apple", "rating": 4.8, "stock": 9, "sold": 145, "description": "M2 chipi, Apple Pencil Pro qo'llab-quvvatlash, 11 dyuymli Liquid Retina.", "seller": { "name": "Apple Gadget Uzbekistan", "rating": 4.8, "reviewsCount": 2140 } },
+    { "id": 11, "title": "JBL Charge 5 kolonka", "price": 1890000, "oldPrice": 2200000, "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400", "category": "audio", "brand": "JBL", "rating": 4.6, "stock": 40, "sold": 312, "description": "20 soat o'ynash, suvga chidamli, powerbank funksiyasi. Sayohat uchun ideal.", "seller": { "name": "JBL Sound House", "rating": 4.6, "reviewsCount": 720 } },
+    { "id": 12, "title": "PlayStation 5 Slim", "price": 7200000, "oldPrice": 8000000, "image": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=400", "category": "gaming", "brand": "Sony", "rating": 4.9, "stock": 5, "sold": 89, "description": "4K o'yinlar, DualSense kontroller, tez SSD. Keyingi avlod o'yin konsoli.", "seller": { "name": "Sony Audio Center", "rating": 4.9, "reviewsCount": 980 } },
+    { "id": 13, "title": "Dyson V12 changyutgich", "price": 6500000, "oldPrice": 7200000, "image": "https://images.unsplash.com/photo-1558317374-067fb5f30001?w=400", "category": "home", "brand": "Dyson", "rating": 4.7, "stock": 7, "sold": 54, "description": "Lazerli chang aniqlash, simsiz, kuchli so'rish. Uy tozaligi uchun.", "seller": { "name": "Dyson Home Uzbekistan", "rating": 4.7, "reviewsCount": 310 } },
+    { "id": 14, "title": "Nike Air Max 270", "price": 1450000, "oldPrice": 1800000, "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400", "category": "fashion", "brand": "Nike", "rating": 4.6, "stock": 35, "sold": 421, "description": "Havo yostiqchali amortizatsiya, nafas oluvchi mato, zamonaviy dizayn.", "seller": { "name": "Nike Sport Shop", "rating": 4.6, "reviewsCount": 1120 } },
+    { "id": 15, "title": "Canon EOS R50 kamera", "price": 8700000, "oldPrice": null, "image": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=400", "category": "cameras", "brand": "Canon", "rating": 4.8, "stock": 11, "sold": 67, "description": "24MP, 4K video, avtofokus. Kontent ijodkorlari uchun mukammal.", "seller": { "name": "Canon Foto Markazi", "rating": 4.8, "reviewsCount": 260 } },
+    { "id": 16, "title": "Xiaomi Mi Band 8", "price": 490000, "oldPrice": 650000, "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=400", "category": "watches", "brand": "Xiaomi", "rating": 4.4, "stock": 60, "sold": 780, "description": "16 kunlik batareya, 150+ sport rejimi, yurak urishi monitoringi.", "seller": { "name": "Mi Store Tashkent", "rating": 4.6, "reviewsCount": 3210 } }
+  ],
+  "categories": [
+    { "id": 1, "name": "Telefonlar", "slug": "phones", "icon": "📱" },
+    { "id": 2, "name": "Noutbuklar", "slug": "laptops", "icon": "💻" },
+    { "id": 3, "name": "Audio", "slug": "audio", "icon": "🎧" },
+    { "id": 4, "name": "Soatlar", "slug": "watches", "icon": "⌚" },
+    { "id": 5, "name": "Planshetlar", "slug": "tablets", "icon": "📲" },
+    { "id": 6, "name": "Geyming", "slug": "gaming", "icon": "🎮" },
+    { "id": 7, "name": "Uy uchun", "slug": "home", "icon": "🏠" },
+    { "id": 8, "name": "Kiyim", "slug": "fashion", "icon": "👟" },
+    { "id": 9, "name": "Kameralar", "slug": "cameras", "icon": "📷" }
+  ],
+  "branches": [
+    { "id": 1, "name": "Chilonzor filiali", "address": "Toshkent sh., Chilonzor t., Bunyodkor shoh ko'chasi 12" },
+    { "id": 2, "name": "Yunusobod filiali", "address": "Toshkent sh., Yunusobod t., Amir Temur shoh ko'chasi 45" },
+    { "id": 3, "name": "Mirzo Ulug'bek filiali", "address": "Toshkent sh., Mirzo Ulug'bek t., Buyuk Ipak Yo'li 8" },
+    { "id": 4, "name": "Sergeli filiali", "address": "Toshkent sh., Sergeli t., Qatortol ko'chasi 3" }
+  ],
+  "orders": [],
+  "users": []
+}

@@ -1,0 +1,42 @@
+import { create } from 'zustand'
+import { persist } from 'zustand/middleware'
+
+// Savat — localStorage'da saqlanadi (persist middleware)
+export const useCartStore = create(
+  persist(
+    (set, get) => ({
+      items: [], // [{ ...product, qty }]
+
+      addItem: (product) => {
+        const items = get().items
+        const existing = items.find((i) => i.id === product.id)
+        if (existing) {
+          set({
+            items: items.map((i) =>
+              i.id === product.id ? { ...i, qty: i.qty + 1 } : i
+            ),
+          })
+        } else {
+          set({ items: [...items, { ...product, qty: 1 }] })
+        }
+      },
+
+      removeItem: (id) =>
+        set({ items: get().items.filter((i) => i.id !== id) }),
+
+      updateQty: (id, qty) => {
+        if (qty < 1) return
+        set({
+          items: get().items.map((i) => (i.id === id ? { ...i, qty } : i)),
+        })
+      },
+
+      clearCart: () => set({ items: [] }),
+
+      // Hisoblanadigan qiymatlar
+      totalItems: () => get().items.reduce((sum, i) => sum + i.qty, 0),
+      totalPrice: () => get().items.reduce((sum, i) => sum + i.price * i.qty, 0),
+    }),
+    { name: 'uzshop-cart' }
+  )
+)
